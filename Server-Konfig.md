@@ -14,5 +14,6 @@
 -----------------------------------------------------------
 11. I serverhanteraren så lägg till roller och funktioner
 12. Välj "Active Directory Domain Services, DNS-Server och fjärrskrivbordstjänser"
-13. Skapa en domän (skog) - ViktorsVinklar.Local
-14. 
+13. Installera
+14. Skapa en domän (skog) - ViktorsVinklar.Local
+
